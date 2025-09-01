@@ -4,12 +4,12 @@ body {
 }
 
 .navbar {
-  background-color: #1cfcf5;
+  background-color: #5ab9b2;
   font-weight: 800;
 }
 
 #landing {
-background-color: #00d5ff;
+background-color: #cae6e4;
 }
 
 #landing img {
@@ -22,65 +22,71 @@ background-color: #00d5ff;
 	font-family: "Montserrat";
 	font-weight: 800;
 	font-size: 40px;
-	color: #005bce;
+	color: #467f7b;
 }
 
 #landing h2 {
 	font-family: "Montserrat";
 	font-weight: 600;
 	font-size: 25px;
-	color: #005bce;
+	color: #467f7b;
 }
 
 #landing p {
 	font-family: "Montserrat";
 	font-size: 15px;
-	color: #0f5511;
+	color: #467f7b;
 }
 
-#base {
+#base1 {
 	padding: 12px 32px;
 	border-radius: 500px;
-	background: #B59066;
+	background: #4f6a66;
 	font-family: Montserrat;
 	font-weight: 600;
 	font-size: 15px;
 	text-align: center;
-	color: #005bce;
+	color: #e0ede7;
+}
+
+#base2 {
+	font-family: Montserrat;
+	font-weight: 600;
+	font-size: 15px;
+	color: #467f7b;
 }
 
 
 #projects {
-	background-color: #63a1ff;
+	background-color: #c4a775;
 
 }
 
 #tools h1 {
 	font-family: "Montserrat";
-	font-weight: 600;
+	font-weight: 800;
 	font-size: 40px;
-	color: #a77e00;
+	color: #467f7b;
 }
 
 #tools h2 {
 	font-family: "Montserrat";
 	font-weight: 600;
 	font-size: 25px;
-	color: #a77e00;
+	color: #467f7b;
 }
 
 #contact {
-	background-color: #63a1ff;
-
+	background-color: #c4a775;
 }
 
 div h1 {
 	font-family: "Montserrat";
-	font-weight: 600;
+	font-weight: 800;
 	font-size: 40px;
-	color: #a77e00;
+	color: #467f7b;
 }
 
 footer {
-	background-color: #1cfcf5;
+	background-color: #5ab9b2;
 }
